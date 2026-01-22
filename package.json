@@ -1,0 +1,26 @@
+{
+  "name": "inf-dex-scanner",
+  "version": "1.0.0",
+  "description": "Приложение для сканирования и просмотра DEXIS файлов",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --config"
+  },
+  "keywords": [
+    "electron",
+    "dexis",
+    "scanner"
+  ],
+  "author": "Inf-Dex Scanner",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.2.0",
+    "electron-builder": "^24.9.1",
+    "electron-packager": "^17.1.2"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.2",
+    "iconv-lite": "^0.6.3"
+  }
+}

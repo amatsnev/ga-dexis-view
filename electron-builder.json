@@ -1,0 +1,18 @@
+{
+  "appId": "com.example.inf-dex-scanner",
+  "productName": "DEXIS File Scanner",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "**/*",
+    "!node_modules/**/*",
+    "!*.log",
+    "!*.tmp",
+    "!dist/**/*"
+  ],
+  "win": {
+    "target": "portable",
+    "icon": "icon.ico"
+  }
+}
